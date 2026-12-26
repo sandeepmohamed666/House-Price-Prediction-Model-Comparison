@@ -6,6 +6,7 @@
   <img src="https://img.shields.io/badge/Machine%20Learning-Regression-orange" />
   <img src="https://img.shields.io/badge/Algorithms-25-purple" />
   <img src="https://img.shields.io/badge/Evaluation%20Metrics-14-success" />
+  <img src="https://img.shields.io/badge/Model%20Optimization-Hyperparameter%20Tuning-blueviolet" />
   <img src="https://img.shields.io/badge/Scikit--Learn-Model%20Training-F7931E?logo=scikitlearn&logoColor=white" />
   <img src="https://img.shields.io/badge/XGBoost-Boosting-189B65" />
   <img src="https://img.shields.io/badge/LightGBM-Boosting-2E8B57" />
@@ -16,10 +17,10 @@
   <img src="https://img.shields.io/badge/Seaborn-Visualization-4C72B0" />
   <img src="https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white" />
   <img src="https://img.shields.io/badge/Joblib-Model%20Persistence-blue" />
+  <img src="https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B?logo=streamlit&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-Repository-181717?logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/Status-Completed-success" />
 </p>
----
 
 ## 📌 Project Overview
 
