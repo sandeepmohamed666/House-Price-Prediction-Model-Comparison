@@ -5,12 +5,20 @@
   <img src="https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Machine%20Learning-Regression-orange" />
   <img src="https://img.shields.io/badge/Algorithms-25-purple" />
+  <img src="https://img.shields.io/badge/Evaluation%20Metrics-14-success" />
   <img src="https://img.shields.io/badge/Scikit--Learn-Model%20Training-F7931E?logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/XGBoost-Boosting-189B65" />
+  <img src="https://img.shields.io/badge/LightGBM-Boosting-2E8B57" />
+  <img src="https://img.shields.io/badge/CatBoost-Boosting-FFCC00" />
   <img src="https://img.shields.io/badge/Pandas-Data%20Analysis-150458?logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/Model%20Selection-RMSE-success" />
+  <img src="https://img.shields.io/badge/NumPy-Numerical%20Computing-013243?logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Matplotlib-Visualization-11557C" />
+  <img src="https://img.shields.io/badge/Seaborn-Visualization-4C72B0" />
+  <img src="https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Joblib-Model%20Persistence-blue" />
+  <img src="https://img.shields.io/badge/GitHub-Repository-181717?logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/Status-Completed-success" />
 </p>
-
 ---
 
 ## 📌 Project Overview
